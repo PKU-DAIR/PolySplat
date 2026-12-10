@@ -1,0 +1,44 @@
+# Build artifacts
+build/
+.benchmark_build/
+*.so
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local results / scratch dirs
+bench_results/
+reports/
+.cache/
+.pytest_cache/
+dist/
+*.nsys-rep
+*.ncu-rep
+*.prof
+*.trace
+
+# Local credentials and machine-specific environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db

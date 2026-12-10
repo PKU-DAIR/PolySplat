@@ -1,0 +1,18 @@
+diff --git a/csrc/cuda_rasterizer/render.cu b/csrc/cuda_rasterizer/render.cu
+index 990965e..4cadad8 100644
+--- a/csrc/cuda_rasterizer/render.cu
++++ b/csrc/cuda_rasterizer/render.cu
+@@ -298,11 +298,11 @@ __global__ void renderCUDA(
+ 		}
+ 		else if ((lane & 4) == 0)
+ 		{
+-			load_enable = load_enable && point_id + 0 < range.y;
++			load_enable = load_enable && point_id + 1 < range.y;
+ 		}
+ 		else
+ 		{
+-			load_enable = load_enable && point_id + 1 < range.y;
++			load_enable = load_enable && point_id + 2 < range.y;
+ 		}
+ 		if (load_enable)
+ 		{

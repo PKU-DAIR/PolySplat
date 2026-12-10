@@ -1,0 +1,3 @@
+-r requirements.txt
+Pillow>=9
+scikit-image>=0.20

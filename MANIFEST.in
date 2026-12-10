@@ -1,0 +1,11 @@
+include LICENSE
+include README.md
+include THIRD_PARTY_NOTICES.md
+include requirements.txt
+include requirements-eval.txt
+recursive-include LICENSES *.txt
+recursive-include csrc *.cu *.cpp *.h *.hpp *.inl *.txt
+recursive-include data *.json *.md *.patch *.py *.sh
+recursive-include scripts *.json *.md *.patch *.py *.sh
+global-exclude __pycache__
+global-exclude *.py[cod]

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "reference_environment": {
+    "python": "3.11",
+    "pytorch": "2.4.1",
+    "torchvision": "0.19.1",
+    "cuda_wheel": "cu124",
+    "seed": 0
+  },
+  "gaussian_splatting": {
+    "repository": "https://github.com/graphdeco-inria/gaussian-splatting.git",
+    "commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+    "submodules": {
+      "diff-gaussian-rasterization": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0",
+      "simple-knn": "86710c2d4b46680c02301765dd79e465819c8f19"
+    },
+    "local_patch": "../../patches/gaussian-splatting-camera-models.patch"
+  },
+  "nerfbaselines": {
+    "repository": "https://github.com/nerfbaselines/nerfbaselines.git",
+    "commit": "cde53bda36e65985ca15c79957725a9054fb55b4"
+  },
+  "benchmark_comparators": {
+    "flashgs": {
+      "repository": "https://github.com/InternLandMark/FlashGS.git",
+      "commit": "cdfc4e4002318423eda356eed02df8e01fa32cb6"
+    },
+    "gsplat": {
+      "repository": "https://github.com/nerfstudio-project/gsplat.git",
+      "commit": "4e02c700911cf100d3a10f85ea328ff1857dff8d"
+    },
+    "flash3dgs": {
+      "repository": "https://github.com/LingjunGao/flash3dgs.git",
+      "commit": "83b6524ba7e20f8d53b9c4b0e6e80e475dab6553"
+    }
+  },
+  "training": {
+    "iterations": 30000,
+    "save_iterations": [30000],
+    "test_iterations": [-1],
+    "quiet": true,
+    "disable_viewer": true,
+    "gpu_physical_index": 0
+  },
+  "benchmark": {
+    "warmup_per_camera": 10,
+    "measurements_per_camera": 50,
+    "timer": "CUDA events"
+  }
+}

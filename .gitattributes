@@ -1,0 +1,14 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.cu text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+
+# Keep generated benchmark tables readable in diffs.
+*.csv text eol=lf
+*.json text eol=lf
+
+# Vendored code should not dominate repository language statistics.
+csrc/glm/** linguist-vendored

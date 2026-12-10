@@ -1,0 +1,1675 @@
+{
+  "schema_version": 1,
+  "benchmark": "polysplat-76-v1",
+  "purpose": "identity fingerprints for the exact paper artifacts",
+  "targets": [
+    {
+      "bucket": "dl3dv",
+      "id": "032dee9f_30k",
+      "camera_count": 319,
+      "resolutions": [
+        {
+          "width": 3828,
+          "height": 2141
+        }
+      ],
+      "point_cloud": {
+        "sha256": "47d477b8769e416bf16f2dec65cb78e5b4094762fbc7e5efff7b7ba3c227e1ab",
+        "bytes": 373473660,
+        "vertices": 1505936
+      },
+      "cameras": {
+        "sha256": "8c01b9114490f50cf64d18c526b0a42d8d8452a41cb5ca6227a699515d5f61b4",
+        "bytes": 130318
+      }
+    },
+    {
+      "bucket": "dl3dv",
+      "id": "073f5a9b_30k",
+      "camera_count": 410,
+      "resolutions": [
+        {
+          "width": 3809,
+          "height": 2142
+        }
+      ],
+      "point_cloud": {
+        "sha256": "df9f724c8200f4a96241724bdbf84b93ad4f16c8666e92b0c6e9289a31acbd98",
+        "bytes": 141623915,
+        "vertices": 571058
+      },
+      "cameras": {
+        "sha256": "a8abad2872a34fa86ead8e0e8076bbccda957c433a1f54a76868067546463c89",
+        "bytes": 168650
+      }
+    },
+    {
+      "bucket": "eyeful",
+      "id": "riverview_30k",
+      "camera_count": 1056,
+      "resolutions": [
+        {
+          "width": 5874,
+          "height": 8886
+        },
+        {
+          "width": 5884,
+          "height": 8892
+        },
+        {
+          "width": 5884,
+          "height": 8924
+        },
+        {
+          "width": 5890,
+          "height": 8872
+        },
+        {
+          "width": 5890,
+          "height": 8916
+        },
+        {
+          "width": 5896,
+          "height": 8886
+        },
+        {
+          "width": 5896,
+          "height": 8906
+        },
+        {
+          "width": 5896,
+          "height": 8928
+        },
+        {
+          "width": 5898,
+          "height": 8910
+        },
+        {
+          "width": 5904,
+          "height": 8892
+        },
+        {
+          "width": 5904,
+          "height": 8910
+        },
+        {
+          "width": 5906,
+          "height": 8904
+        },
+        {
+          "width": 5910,
+          "height": 8904
+        },
+        {
+          "width": 5910,
+          "height": 8922
+        },
+        {
+          "width": 5910,
+          "height": 8930
+        },
+        {
+          "width": 5914,
+          "height": 8900
+        },
+        {
+          "width": 5918,
+          "height": 8920
+        },
+        {
+          "width": 5918,
+          "height": 8966
+        },
+        {
+          "width": 5920,
+          "height": 8902
+        },
+        {
+          "width": 5920,
+          "height": 8928
+        },
+        {
+          "width": 5920,
+          "height": 8966
+        },
+        {
+          "width": 5922,
+          "height": 8922
+        }
+      ],
+      "point_cloud": {
+        "sha256": "a138761f86d2beac09bf0ae9b70cc28bade303fb9bca6174ceb4a35ea9dc90bd",
+        "bytes": 860611380,
+        "vertices": 3470201
+      },
+      "cameras": {
+        "sha256": "fb3ec02e81a033b7562d06377e2c641b70438cd45fcdb9c9470c4419a6761644",
+        "bytes": 435429
+      }
+    },
+    {
+      "bucket": "eyeful",
+      "id": "table_30k",
+      "camera_count": 1188,
+      "resolutions": [
+        {
+          "width": 5940,
+          "height": 8448
+        },
+        {
+          "width": 5960,
+          "height": 8468
+        },
+        {
+          "width": 5962,
+          "height": 8478
+        },
+        {
+          "width": 5976,
+          "height": 8492
+        },
+        {
+          "width": 5986,
+          "height": 8506
+        },
+        {
+          "width": 5994,
+          "height": 8512
+        },
+        {
+          "width": 5998,
+          "height": 8512
+        },
+        {
+          "width": 6026,
+          "height": 8552
+        },
+        {
+          "width": 6626,
+          "height": 9288
+        }
+      ],
+      "point_cloud": {
+        "sha256": "ba9d2fd73577e9831c3e8f4cc69ec7fb8ecbbe1bfb4feba1c45cb50cbd9d641c",
+        "bytes": 681286052,
+        "vertices": 2747115
+      },
+      "cameras": {
+        "sha256": "d2f82e26851058c0ff585f8a474719a82085549d9fcbe1269092c91055da6e24",
+        "bytes": 493033
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "bicycle",
+      "camera_count": 194,
+      "resolutions": [
+        {
+          "width": 4946,
+          "height": 3286
+        }
+      ],
+      "point_cloud": {
+        "sha256": "64d357cb25bd85f710f8551a18d830f8497277fbd8c5805adfd72ffe9ca78227",
+        "bytes": 1520726124,
+        "vertices": 6131954
+      },
+      "cameras": {
+        "sha256": "5f0ebcb6b33e415061a485ed9961fb277cf7e875586f0d82d88b746d9d9fd502",
+        "bytes": 77427
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "bonsai",
+      "camera_count": 292,
+      "resolutions": [
+        {
+          "width": 3118,
+          "height": 2078
+        }
+      ],
+      "point_cloud": {
+        "sha256": "a16af6d8815498ffbf9eb5d5ee93f5bcc9dca34c4e3eb6f7a796ef9e97c0d273",
+        "bytes": 308716644,
+        "vertices": 1244819
+      },
+      "cameras": {
+        "sha256": "41e623748141d5b1a292c2bcafbf9e897a3876f90c11a14618e9ac6190b05af3",
+        "bytes": 116695
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "counter",
+      "camera_count": 240,
+      "resolutions": [
+        {
+          "width": 3115,
+          "height": 2076
+        }
+      ],
+      "point_cloud": {
+        "sha256": "d676d3d9c4730933030e8cc02017bdf5c73c0ac58fafee05b8130f6369be39e4",
+        "bytes": 303294620,
+        "vertices": 1222956
+      },
+      "cameras": {
+        "sha256": "b14b030b1537bf61724b8e36f64f33c8457715b825d1cc360c40b1bb971de433",
+        "bytes": 95501
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "drjohnson",
+      "camera_count": 263,
+      "resolutions": [
+        {
+          "width": 1332,
+          "height": 876
+        }
+      ],
+      "point_cloud": {
+        "sha256": "93b443fdebae902c7eee96a3f34f44539c1fbac94f87f48bde8c0e8bca8ac1e6",
+        "bytes": 844479476,
+        "vertices": 3405153
+      },
+      "cameras": {
+        "sha256": "5419993e3ebde5f59e50976a2b7f08708a161794ce83b36871602945a62fb503",
+        "bytes": 105635
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "flowers",
+      "camera_count": 173,
+      "resolutions": [
+        {
+          "width": 5025,
+          "height": 3312
+        }
+      ],
+      "point_cloud": {
+        "sha256": "f2f060ef6d99644f5822aae68f7787c1ec5cfa1a8a7af430adab6b6bfce5cd0c",
+        "bytes": 901840636,
+        "vertices": 3636448
+      },
+      "cameras": {
+        "sha256": "972cfa89b17cd05d0f41faa95e696f9d7aa6099fd38ab3dba296b797a6ccbdc9",
+        "bytes": 69212
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "garden",
+      "camera_count": 185,
+      "resolutions": [
+        {
+          "width": 5187,
+          "height": 3361
+        }
+      ],
+      "point_cloud": {
+        "sha256": "16701d5e0630dfaca74f8794ed7ce2aa23fa922f87dc09a7e37484e8d3f82d5a",
+        "bytes": 1447027964,
+        "vertices": 5834784
+      },
+      "cameras": {
+        "sha256": "60986440d8fdc73b9e8e2493a9b745016e20bf5275963f1c49ee64f8e616a391",
+        "bytes": 73600
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "kitchen",
+      "camera_count": 279,
+      "resolutions": [
+        {
+          "width": 3115,
+          "height": 2078
+        }
+      ],
+      "point_cloud": {
+        "sha256": "0a2a60c5b9e42c77f4e047d65622a0d7fa85cc4c716f2342cae8c897e8d75588",
+        "bytes": 459380612,
+        "vertices": 1852335
+      },
+      "cameras": {
+        "sha256": "f628894cb0f438539f88346e026dda2d6181d9da72d4500f9bc56d2ba621a85f",
+        "bytes": 111500
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "playroom",
+      "camera_count": 225,
+      "resolutions": [
+        {
+          "width": 1264,
+          "height": 832
+        }
+      ],
+      "point_cloud": {
+        "sha256": "3627c41163a903782ff710b955ba6f1e0cab236b1ffacf5c5f912775df6624da",
+        "bytes": 631438300,
+        "vertices": 2546116
+      },
+      "cameras": {
+        "sha256": "948d67f7ff0ebaa1ac2942daf58fa798a956b42dce10bb37cfc6c128991c5957",
+        "bytes": 89710
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "room",
+      "camera_count": 311,
+      "resolutions": [
+        {
+          "width": 3114,
+          "height": 2075
+        }
+      ],
+      "point_cloud": {
+        "sha256": "7db92776b7ee8818866c00de62e1102dde344b5e83abf107e20accd88e2d9201",
+        "bytes": 395158780,
+        "vertices": 1593376
+      },
+      "cameras": {
+        "sha256": "84fcccbd3ae4ea6754bcb7838149a418b3a62275549a67a3e7a7afc5d2f83f45",
+        "bytes": 124668
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "stump",
+      "camera_count": 125,
+      "resolutions": [
+        {
+          "width": 4978,
+          "height": 3300
+        }
+      ],
+      "point_cloud": {
+        "sha256": "e9186b7ab8764680d88fee193efda0a1db437c5ebe437a889284d3163c2f8389",
+        "bytes": 1230527188,
+        "vertices": 4961797
+      },
+      "cameras": {
+        "sha256": "3b42c72e8dbdf920852f40d6a40039c6374650a115bd58bd2f68ccb6312ddba7",
+        "bytes": 49776
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "train",
+      "camera_count": 301,
+      "resolutions": [
+        {
+          "width": 1959,
+          "height": 1090
+        }
+      ],
+      "point_cloud": {
+        "sha256": "70e055d46f53636c83547a59c4998a0a27f64e42fceba45c6b78dfc77f52958d",
+        "bytes": 254575516,
+        "vertices": 1026508
+      },
+      "cameras": {
+        "sha256": "f54e605c11aa577e3cd83702ce69385577da07eb9ae150f0f195116018506563",
+        "bytes": 120800
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "treehill",
+      "camera_count": 141,
+      "resolutions": [
+        {
+          "width": 5068,
+          "height": 3326
+        }
+      ],
+      "point_cloud": {
+        "sha256": "9ee08b775582f627b37e67fb16491d50cc66537935d9d8326cf6ba5af3e533ad",
+        "bytes": 938374260,
+        "vertices": 3783761
+      },
+      "cameras": {
+        "sha256": "7a73ae2795b71fc6a7477a19c1cc76a34b48904fc9c43ba3c2cf93413672c396",
+        "bytes": 56201
+      }
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "truck",
+      "camera_count": 251,
+      "resolutions": [
+        {
+          "width": 1957,
+          "height": 1091
+        }
+      ],
+      "point_cloud": {
+        "sha256": "65ecf4058135a030cddd2198326f67172a4101344b0b54a3fa370cf45ea9688c",
+        "bytes": 630225580,
+        "vertices": 2541226
+      },
+      "cameras": {
+        "sha256": "802e9eb9ee7deb034309baecca6d7de2a02b0cb70897a06bdb9ae36ba5bfd5c6",
+        "bytes": 100406
+      }
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "campus_30k",
+      "camera_count": 22042,
+      "resolutions": [
+        {
+          "width": 1435,
+          "height": 1074
+        },
+        {
+          "width": 1435,
+          "height": 1076
+        },
+        {
+          "width": 1435,
+          "height": 1077
+        },
+        {
+          "width": 1436,
+          "height": 1075
+        },
+        {
+          "width": 1436,
+          "height": 1077
+        }
+      ],
+      "point_cloud": {
+        "sha256": "f74f73b9602f85ea17ec8b1fcb2ff4d26908adc92a8cea91374055b2bdd3bc8e",
+        "bytes": 1196882020,
+        "vertices": 4826131
+      },
+      "cameras": {
+        "sha256": "8cfaf512cc8c90bd6ec80a0019c7bdc7307abb17ae7b047abc3d70aebb2c2c93",
+        "bytes": 13095410
+      }
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "campus_full",
+      "camera_count": 22042,
+      "resolutions": [
+        {
+          "width": 1435,
+          "height": 1074
+        },
+        {
+          "width": 1435,
+          "height": 1076
+        },
+        {
+          "width": 1435,
+          "height": 1077
+        },
+        {
+          "width": 1436,
+          "height": 1075
+        },
+        {
+          "width": 1436,
+          "height": 1077
+        }
+      ],
+      "point_cloud": {
+        "sha256": "d7942752e4430729455e501778a4260886e8b90837cc7bdf19c503f659e08843",
+        "bytes": 14014952485,
+        "vertices": 56511899
+      },
+      "cameras": {
+        "sha256": "8cfaf512cc8c90bd6ec80a0019c7bdc7307abb17ae7b047abc3d70aebb2c2c93",
+        "bytes": 13095410
+      }
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "small_city_30k",
+      "camera_count": 5822,
+      "resolutions": [
+        {
+          "width": 1024,
+          "height": 690
+        }
+      ],
+      "point_cloud": {
+        "sha256": "d54c96d8d277f986b08c2c576286c77c9137baf85b2690d4a878a1961fd45385",
+        "bytes": 617531452,
+        "vertices": 2490040
+      },
+      "cameras": {
+        "sha256": "60508e64cae49c97a0b409c6993453a532934146c898b97a2888db4629f439d0",
+        "bytes": 3354811
+      }
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "small_city_full",
+      "camera_count": 5822,
+      "resolutions": [
+        {
+          "width": 1024,
+          "height": 690
+        }
+      ],
+      "point_cloud": {
+        "sha256": "4480040b25a03b002e2377b106ebb940361126da230505622cf2416457261ad1",
+        "bytes": 3287353877,
+        "vertices": 13255453
+      },
+      "cameras": {
+        "sha256": "60508e64cae49c97a0b409c6993453a532934146c898b97a2888db4629f439d0",
+        "bytes": 3354811
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "fern_30k",
+      "camera_count": 20,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "b5591e847c623a39feefa38b371d55cbfb978dead7f1ff5894f73a72319ed05f",
+        "bytes": 194477675,
+        "vertices": 784178
+      },
+      "cameras": {
+        "sha256": "488bdf8f2893a073df5697932366cb2530e1a40de8a7315b3d60f004da78a7aa",
+        "bytes": 8179
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "flower_30k",
+      "camera_count": 34,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "8f2f6cdece6ba8bcc7299d3faf8187e4fd5d992dca6fc3bf5552eee866d80b73",
+        "bytes": 136392603,
+        "vertices": 549964
+      },
+      "cameras": {
+        "sha256": "e869d46e9282ef24f9837e291e12f07e13f3afa088fafdf466a548b4fb13022d",
+        "bytes": 13980
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "fortress_30k",
+      "camera_count": 42,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "c366ab680f27e08b18dbe29783eb6dcf82dcd3848c7ec5200886d08492c173bb",
+        "bytes": 162968283,
+        "vertices": 657124
+      },
+      "cameras": {
+        "sha256": "e97a4d8e6567d7ef783fe0f1cbf6b75e8f03ef237064915c10e6ff1bd10dbee1",
+        "bytes": 17246
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "horns_30k",
+      "camera_count": 62,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "0583737f0ec1a0a10a9c9cbf88abb4ae25e3ce526cda29e586d02a7c6e9ab21f",
+        "bytes": 190959795,
+        "vertices": 769993
+      },
+      "cameras": {
+        "sha256": "be0f1de75b03f90e7939d68fe6e7997cec567ef691ae3aa38e36572fc23e266c",
+        "bytes": 26229
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "leaves_30k",
+      "camera_count": 26,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "b052ec509da9fd0d0dc710171896402490a9a3fb05246241e21b87d86fd01a81",
+        "bytes": 385363028,
+        "vertices": 1553877
+      },
+      "cameras": {
+        "sha256": "336102b62d2f01e07002736d9c979eb8ac88ce6436099a058f1fefe362cc43aa",
+        "bytes": 10650
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "orchids_30k",
+      "camera_count": 25,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "0c611d9bc704368bc5640b34e229ac2063cfd2c8f0a0ad4bbc3e45160deb8df7",
+        "bytes": 275182332,
+        "vertices": 1109600
+      },
+      "cameras": {
+        "sha256": "dd208cd3fec97b05943df6c19b1163b5f674df8151c22b4cba3fb982cbd977c1",
+        "bytes": 10138
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "room_30k",
+      "camera_count": 41,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "7aa3d52dcac8401b2afaa26d06f492aed6d1a7cbbd7fbc21fd311b6172ee409e",
+        "bytes": 60776411,
+        "vertices": 245060
+      },
+      "cameras": {
+        "sha256": "de150835cf1f02f2bd21097a71972f88c982c47be0ff653e685b91aa712907a4",
+        "bytes": 17374
+      }
+    },
+    {
+      "bucket": "llff",
+      "id": "trex_30k",
+      "camera_count": 55,
+      "resolutions": [
+        {
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "point_cloud": {
+        "sha256": "714360c971385faf5afa92c4de8dc27ff5bd7235c8b00f185cfc58568f3bb420",
+        "bytes": 155718995,
+        "vertices": 627893
+      },
+      "cameras": {
+        "sha256": "d7dd6cadeb7b745b4e8c6cb15d0a09aff958404c01753a97d2d3a145e7551e38",
+        "bytes": 23366
+      }
+    },
+    {
+      "bucket": "mill19",
+      "id": "building_30k",
+      "camera_count": 1940,
+      "resolutions": [
+        {
+          "width": 4608,
+          "height": 3456
+        }
+      ],
+      "point_cloud": {
+        "sha256": "18a1c7cbd9305a3065e909040f829ace3de492d7d70d414e199fa4ebe54c2e32",
+        "bytes": 706662652,
+        "vertices": 2849440
+      },
+      "cameras": {
+        "sha256": "07756eded3deeea84e5b28a7ad319740832b0742e18d7eda622961ef14b16574",
+        "bytes": 786790
+      }
+    },
+    {
+      "bucket": "mill19",
+      "id": "rubble_30k",
+      "camera_count": 1678,
+      "resolutions": [
+        {
+          "width": 4608,
+          "height": 3456
+        }
+      ],
+      "point_cloud": {
+        "sha256": "45668c29492eab3933dfad953a4ea2c16a3e728607b1c361824a79b3103eacf5",
+        "bytes": 790657028,
+        "vertices": 3188127
+      },
+      "cameras": {
+        "sha256": "747dab69d796fbcc9334053a42cba133cb178f6b99159cb8eeadcbc86873d4dd",
+        "bytes": 679939
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "bww_entrance_30k",
+      "camera_count": 386,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "point_cloud": {
+        "sha256": "1cc81ea478774849cc8acefcd71215a1aae87f11c4f9fda6563a8447fc88a2e6",
+        "bytes": 439869460,
+        "vertices": 1773661
+      },
+      "cameras": {
+        "sha256": "74ea6c005d58e45ebca3abafaacf4724862b283bbbfdb83c5803578f39ea9d81",
+        "bytes": 157532
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "campanelle_30k",
+      "camera_count": 307,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "point_cloud": {
+        "sha256": "f0927dafae43e0d80bc0a0e52d28b02cf54758f9645b23f2e2be0bd3848128ae",
+        "bytes": 350475876,
+        "vertices": 1413203
+      },
+      "cameras": {
+        "sha256": "02cf55fb7d4a63268b6f787aab931c6ac5bdb4d63079e01860499b95e8eb2a3a",
+        "bytes": 125215
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "desolation_30k",
+      "camera_count": 207,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "point_cloud": {
+        "sha256": "234f131874ec5341bdc36901f91921d48f73bdbdf2056dec9357e6c0ff7b65cf",
+        "bytes": 545521676,
+        "vertices": 2199678
+      },
+      "cameras": {
+        "sha256": "9cbbcc77cb8c2b0639f136a6bf89c0673c2da9b3e17c5387bde266fecb13f11d",
+        "bytes": 84673
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "dozer_30k",
+      "camera_count": 359,
+      "resolutions": [
+        {
+          "width": 3008,
+          "height": 2000
+        }
+      ],
+      "point_cloud": {
+        "sha256": "12db7090655411b8a015c1ed53908d822709242fa1f2566040f93c395c1d319f",
+        "bytes": 81059835,
+        "vertices": 326848
+      },
+      "cameras": {
+        "sha256": "05f007d09f1e5d4451c7c9c9bfec35d3f99ac8afe38440cf10dd583e521749fd",
+        "bytes": 147491
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "egypt_30k",
+      "camera_count": 302,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "point_cloud": {
+        "sha256": "c0ce9e58d5b4c2825cb1becd229a12985dd7b7ee828f3bb2077eb394f3a18420",
+        "bytes": 1265417068,
+        "vertices": 5102482
+      },
+      "cameras": {
+        "sha256": "af219729ffdadc610e693998e69994c11582aa5a0f6ddbcca43e63b89845489f",
+        "bytes": 123711
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "floating-tree_30k",
+      "camera_count": 130,
+      "resolutions": [
+        {
+          "width": 3008,
+          "height": 2000
+        }
+      ],
+      "point_cloud": {
+        "sha256": "c0bcc422af31d41dec80c0cead4fcaeca54007e75097959280d1d88b824e8d04",
+        "bytes": 110879603,
+        "vertices": 447089
+      },
+      "cameras": {
+        "sha256": "4fcce5f41760ebdc659806a040b3dce446c909fead2c7722d5037878338a5e0f",
+        "bytes": 53253
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "library_30k",
+      "camera_count": 398,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "point_cloud": {
+        "sha256": "2465979c614f6db6a09ea703d92e7406c243ff7f5dd7fc2c11961490a0d449ed",
+        "bytes": 566028796,
+        "vertices": 2282368
+      },
+      "cameras": {
+        "sha256": "809fd958b019f565c357ba4fe47426015c1c98434bda538cefc39c83b7c8f214",
+        "bytes": 163288
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "person_30k",
+      "camera_count": 381,
+      "resolutions": [
+        {
+          "width": 1080,
+          "height": 2400
+        }
+      ],
+      "point_cloud": {
+        "sha256": "03772def8bcec402c9d01ffc522ba12396caff98820b2259953c991889f14d6e",
+        "bytes": 508168908,
+        "vertices": 2049062
+      },
+      "cameras": {
+        "sha256": "c7a4b05ae424c8d221b5dcc8fea4c151074e76fb466c42b5755206a5c38af4df",
+        "bytes": 155308
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "plane_30k",
+      "camera_count": 317,
+      "resolutions": [
+        {
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "point_cloud": {
+        "sha256": "34e4413491748f164851c9372b4bfb706ff497f56e02b4a0241bd5edf464cd0f",
+        "bytes": 554298892,
+        "vertices": 2235070
+      },
+      "cameras": {
+        "sha256": "6be99e496f96b32a35f4aebfc1c34d26bee9d77e4b665f818b2729117cb41c4b",
+        "bytes": 129948
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "redwoods2_30k",
+      "camera_count": 346,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "point_cloud": {
+        "sha256": "3bdb013284801945c7d28f85fa197503e11947f5e71f3da48a46c6f291489f4e",
+        "bytes": 638093876,
+        "vertices": 2572953
+      },
+      "cameras": {
+        "sha256": "de5bfe1a276de47c4ae0c8d48071bdeb9c2866a762da05fa4e3c2751d3141a71",
+        "bytes": 141803
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "storefront_30k",
+      "camera_count": 1030,
+      "resolutions": [
+        {
+          "width": 720,
+          "height": 960
+        }
+      ],
+      "point_cloud": {
+        "sha256": "57f2b739b294ec77fb6b8c7d3da881a46bbdf172de63857a47e0b1cec99b19c8",
+        "bytes": 152307259,
+        "vertices": 614136
+      },
+      "cameras": {
+        "sha256": "a234e93f5019dff023905340782be07a7f616eb87d5f24ab14a422d7e1c891c5",
+        "bytes": 417895
+      }
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "vegetation_30k",
+      "camera_count": 463,
+      "resolutions": [
+        {
+          "width": 720,
+          "height": 960
+        }
+      ],
+      "point_cloud": {
+        "sha256": "6efc714685948f1d692d377fb5e5d833763d3739c068a6b3eb63c8f37663c3cc",
+        "bytes": 247917707,
+        "vertices": 999662
+      },
+      "cameras": {
+        "sha256": "9e6d8db142f09fc195c8135253b1ca2f33124c2914744ce5715850004b1948f4",
+        "bytes": 186951
+      }
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "curasao_30k",
+      "camera_count": 21,
+      "resolutions": [
+        {
+          "width": 1776,
+          "height": 1182
+        }
+      ],
+      "point_cloud": {
+        "sha256": "d900aa18f2d9d80fc367b05f25f33e27b5c63a6bc567e7cdadbef69837dee04c",
+        "bytes": 219942067,
+        "vertices": 886857
+      },
+      "cameras": {
+        "sha256": "4e2122c5d94fa3ca4e394393e1b5346a15efc9f93987c316bb1d297db60f917c",
+        "bytes": 8525
+      }
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "iui3_30k",
+      "camera_count": 29,
+      "resolutions": [
+        {
+          "width": 1370,
+          "height": 913
+        }
+      ],
+      "point_cloud": {
+        "sha256": "fe3dd6cb8c4fcf4299d5e50f7feb0acccb468a5050a261e1e84077ef0a4cb833",
+        "bytes": 286058372,
+        "vertices": 1153455
+      },
+      "cameras": {
+        "sha256": "1f42554b5e497d5fd7c8caf778ebf1cab74639dbb728ec5275cc46e44511ddb1",
+        "bytes": 11724
+      }
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "japanese-gradens_30k",
+      "camera_count": 20,
+      "resolutions": [
+        {
+          "width": 1370,
+          "height": 913
+        }
+      ],
+      "point_cloud": {
+        "sha256": "bed5e5418f954d0125effe9da9f55a5cf43fb29b04b64410f7ac33f421eb46c0",
+        "bytes": 255909756,
+        "vertices": 1031888
+      },
+      "cameras": {
+        "sha256": "fc1de8d9e13ed5b6916801ed8250ff3b649f9f1901a75f7a37e8291a15a9061f",
+        "bytes": 8124
+      }
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "panama_30k",
+      "camera_count": 18,
+      "resolutions": [
+        {
+          "width": 1776,
+          "height": 1182
+        }
+      ],
+      "point_cloud": {
+        "sha256": "18845c6c7b2c978bbdd1142049b158156b1c74841dfe981c8b951991d3535c84",
+        "bytes": 214844179,
+        "vertices": 866301
+      },
+      "cameras": {
+        "sha256": "ab18994a983a2d08ed013dadcb8e845c279bd24ac1f5c1ce9137f4868d8c3209",
+        "bytes": 7305
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "auditorium_30k",
+      "camera_count": 298,
+      "resolutions": [
+        {
+          "width": 982,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "f5352cea783abb6f1e740bdede03bea3d3b5bbd94821909efb6be2d6bd5c51db",
+        "bytes": 146976003,
+        "vertices": 592639
+      },
+      "cameras": {
+        "sha256": "71e1c28bf23125ee9b725fd4e16d679aecc0d1f1ed192669d2d20afba3f5f71e",
+        "bytes": 119623
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "ballroom_30k",
+      "camera_count": 324,
+      "resolutions": [
+        {
+          "width": 981,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "2d67aff8fb956da35a82638d25d1c636ed4d7f3120725cd63c5eef56d0812e9a",
+        "bytes": 666754988,
+        "vertices": 2688522
+      },
+      "cameras": {
+        "sha256": "167ef0612757e8db09ecb27f47c754ea63a9c09dd8ee129967bd3fb66cc417da",
+        "bytes": 130489
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "barn_30k",
+      "camera_count": 410,
+      "resolutions": [
+        {
+          "width": 978,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "03690ebf059982dfde9a5df379ef5d09e34f5d6e4130b37b13dfc86fd45dacf8",
+        "bytes": 237563459,
+        "vertices": 957911
+      },
+      "cameras": {
+        "sha256": "6fad3bef1063c3ec6cf99d5ddb72a388dbe8bc924abdd31afb63a188b80a9b32",
+        "bytes": 165733
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "caterpillar_30k",
+      "camera_count": 383,
+      "resolutions": [
+        {
+          "width": 979,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "658dcbd9d3555b10a36dc716ad378be9a3737d06762ac062b011844cf9e70aa6",
+        "bytes": 288483564,
+        "vertices": 1163234
+      },
+      "cameras": {
+        "sha256": "55f4d8018b7eba500ab528cae552cfbf0a5047e16243886e3debc6c31b247127",
+        "bytes": 153901
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "church_30k",
+      "camera_count": 507,
+      "resolutions": [
+        {
+          "width": 980,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "fe56fbc0558b747e8d57de5fdefb73b1d9af9222e62cbb18e3e9fded8c7793fe",
+        "bytes": 508587284,
+        "vertices": 2050749
+      },
+      "cameras": {
+        "sha256": "9d7780965a8827981a619add3cecbc57ee04257c2a00cc924df582da90ae37f3",
+        "bytes": 203147
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "courthouse_30k",
+      "camera_count": 1106,
+      "resolutions": [
+        {
+          "width": 979,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "428ceb79fa3b7f03bd306053b19113b94804865f1433a5b4ad7bc1f104b7f31f",
+        "bytes": 181165779,
+        "vertices": 730501
+      },
+      "cameras": {
+        "sha256": "6962f0012971f8c6976403ac83a328fa565b9fa12de34c75a3fb439afce03cf0",
+        "bytes": 442114
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "courtroom_30k",
+      "camera_count": 301,
+      "resolutions": [
+        {
+          "width": 982,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "83beef2dc7b528efaf00f038985d710b159b107f6616b30302c57f653b3c557f",
+        "bytes": 606606556,
+        "vertices": 2445988
+      },
+      "cameras": {
+        "sha256": "052568353bb838bb4c6b29ed684cf445ec153bfb70864ba52813d10b9599f980",
+        "bytes": 120178
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "family_30k",
+      "camera_count": 152,
+      "resolutions": [
+        {
+          "width": 979,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "adc77aa2c0bc119ab42997e34a7c62628990a014fddf9bbe9b93e62c35338245",
+        "bytes": 459247932,
+        "vertices": 1851800
+      },
+      "cameras": {
+        "sha256": "df4f6692266a6efe8f7a9f7b4721618dd57f990ad193bc3a9c836d0f0ae1a05b",
+        "bytes": 60784
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "francis_30k",
+      "camera_count": 302,
+      "resolutions": [
+        {
+          "width": 981,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "e41c2d03e056a29154c78f7934924735956dc4b683b9be2464629cf2a337e251",
+        "bytes": 181085675,
+        "vertices": 730178
+      },
+      "cameras": {
+        "sha256": "8e37f69a6f8553163e719b4c9e77416239a91f07e4afe1189e72e1b3824d1911",
+        "bytes": 120607
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "horse_30k",
+      "camera_count": 151,
+      "resolutions": [
+        {
+          "width": 980,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "6015e07d6880d2060fe544a0ddac4aeddeac9b3320abf271566132380b51de11",
+        "bytes": 299791620,
+        "vertices": 1208831
+      },
+      "cameras": {
+        "sha256": "abd94f01c05802fb5b42cabe28a44f0ae3496f0271a4b68d4f7355e6538c0e30",
+        "bytes": 60458
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "ignatius_30k",
+      "camera_count": 263,
+      "resolutions": [
+        {
+          "width": 979,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "2a70fc109ab50170b7688b1aa0b12b9b76890d4aac72b274558e0c5dcc5ce6be",
+        "bytes": 596378788,
+        "vertices": 2404747
+      },
+      "cameras": {
+        "sha256": "7e75057456ec1ae2052d697e8a0447af257782ea10024e01aa5034673a87b045",
+        "bytes": 105324
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "lighthouse_30k",
+      "camera_count": 309,
+      "resolutions": [
+        {
+          "width": 1076,
+          "height": 546
+        }
+      ],
+      "point_cloud": {
+        "sha256": "c889c833e53a5c1bef3d1a5d3b231157638a6b11e68cb57cf5a46a8862cf3c39",
+        "bytes": 213486627,
+        "vertices": 860827
+      },
+      "cameras": {
+        "sha256": "f61cbebbba95e49cb00d1d10e9976b11625c77aae4f9b202efa33a12c87dd336",
+        "bytes": 124033
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "m60_30k",
+      "camera_count": 313,
+      "resolutions": [
+        {
+          "width": 1077,
+          "height": 546
+        }
+      ],
+      "point_cloud": {
+        "sha256": "a36c431a292dcdf28882e661094b5ded36fb6cd318b18c146aa8c76a76001b4a",
+        "bytes": 357117316,
+        "vertices": 1439983
+      },
+      "cameras": {
+        "sha256": "4cd6276950ecfb65859c32ffc446c87576c57f66718891555eb12742a580c362",
+        "bytes": 125631
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "meetingroom_30k",
+      "camera_count": 371,
+      "resolutions": [
+        {
+          "width": 980,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "ffe9d925b4f2196c5c9bcbcebde816e253108b4fdb2095a3bf93aa1bb660fb63",
+        "bytes": 280245500,
+        "vertices": 1130016
+      },
+      "cameras": {
+        "sha256": "a83139808175ad9991e7411ed3781d677b0d84e855fa9a0f1267d14716f9a592",
+        "bytes": 149418
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "museum_30k",
+      "camera_count": 301,
+      "resolutions": [
+        {
+          "width": 982,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "057141d7675ce0a104c4b7016e1316b726165de32e4d59beead5b34611b4298c",
+        "bytes": 872887132,
+        "vertices": 3519700
+      },
+      "cameras": {
+        "sha256": "f9b79578359d49addaa6058e8ba0c2a61d186b64ac2054914e163ecb4aa8e09b",
+        "bytes": 120121
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "palace_30k",
+      "camera_count": 501,
+      "resolutions": [
+        {
+          "width": 1003,
+          "height": 546
+        }
+      ],
+      "point_cloud": {
+        "sha256": "75d60f5d1d775edd49d922d5858c19b6bfdc278fc2ec2ab6ea97c71456dc857d",
+        "bytes": 178587075,
+        "vertices": 720103
+      },
+      "cameras": {
+        "sha256": "f9fc9a169676ea5193d4528b41fd1e160182d47b5439cff12a5bae20cd1ee050",
+        "bytes": 200127
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "panther_30k",
+      "camera_count": 314,
+      "resolutions": [
+        {
+          "width": 1076,
+          "height": 546
+        }
+      ],
+      "point_cloud": {
+        "sha256": "4c1d9fa356192b47846d14ed374fe7a8210430be08510b003b6eede1a20df29c",
+        "bytes": 375884220,
+        "vertices": 1515656
+      },
+      "cameras": {
+        "sha256": "edbf3cdde144e9dda3662cf6df3ecd9c306416d36874e774c6e6d349931c2017",
+        "bytes": 126838
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "playground_30k",
+      "camera_count": 307,
+      "resolutions": [
+        {
+          "width": 1006,
+          "height": 547
+        }
+      ],
+      "point_cloud": {
+        "sha256": "233db3446904f82a502b1d6cd3218ac481bf1a10123c8f221763fa7d1cbe9fc6",
+        "bytes": 464510244,
+        "vertices": 1873019
+      },
+      "cameras": {
+        "sha256": "3cb2402efbdacc5f1aac61d575f833c052db588f729753b55ea56c83dae5645b",
+        "bytes": 123936
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "temple_30k",
+      "camera_count": 302,
+      "resolutions": [
+        {
+          "width": 980,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "68f93f4638c706bc594cef6b1bc7bb74c55123049b975bb45b33cf91f2cb48ef",
+        "bytes": 198894803,
+        "vertices": 801989
+      },
+      "cameras": {
+        "sha256": "ebf9ded8b9203f52a6ed7536cadb9e0b09e43318928732d869066111434b82b2",
+        "bytes": 120846
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "train_30k",
+      "camera_count": 301,
+      "resolutions": [
+        {
+          "width": 980,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "b04d3f2aeb869daca806ec0f09c354e91b814c30f824d0c23f75beb4cf9072ac",
+        "bytes": 270606980,
+        "vertices": 1091151
+      },
+      "cameras": {
+        "sha256": "0e5fb129146e120ff591bdce5124c83676ea5689ec22bbcd50c332e5df4e4b49",
+        "bytes": 120830
+      }
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "truck_30k",
+      "camera_count": 251,
+      "resolutions": [
+        {
+          "width": 979,
+          "height": 543
+        }
+      ],
+      "point_cloud": {
+        "sha256": "524b723583c4f66da911f554fe1eaebdfb679b82238cfb0194b926d9c3f799fe",
+        "bytes": 521450052,
+        "vertices": 2102615
+      },
+      "cameras": {
+        "sha256": "5c87044550d8a8bc70d91fc3f82a851dd5ab6671d78a4e6bcab01e4ab7d4d2fa",
+        "bytes": 100433
+      }
+    },
+    {
+      "bucket": "urbanscene3d",
+      "id": "residence_30k",
+      "camera_count": 2561,
+      "resolutions": [
+        {
+          "width": 5472,
+          "height": 3648
+        }
+      ],
+      "point_cloud": {
+        "sha256": "4fd363022556f7f3805143438e56b4aa7e7d576ca6ea9bd9e2d5bd0ec0adcdf0",
+        "bytes": 2678703349,
+        "vertices": 10801217
+      },
+      "cameras": {
+        "sha256": "1c55c780ec162d6f3df82ef31192328ac503702ac2505e3146c9e28db53a0d07",
+        "bytes": 1027464
+      }
+    },
+    {
+      "bucket": "worldengine_navtest",
+      "id": "2021.05.25.14.16.10_veh-35_00083_00485-0c318d7923d15b78_30k",
+      "camera_count": 920,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1120
+        }
+      ],
+      "point_cloud": {
+        "sha256": "2d58a1b102eb0a0cbbf6911d7971fa6bb357097e365cd35914bc5360367b3484",
+        "bytes": 40921035,
+        "vertices": 164998
+      },
+      "cameras": {
+        "sha256": "e1ccd68331514d94befe155610089da6e2186acd4dec45fb4746b9841e7e32de",
+        "bytes": 373344
+      }
+    },
+    {
+      "bucket": "worldengine_navtest",
+      "id": "2021.05.25.14.16.10_veh-35_00083_00485-24567f5ad57455c4_30k",
+      "camera_count": 1384,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1120
+        }
+      ],
+      "point_cloud": {
+        "sha256": "c91a82ef9b59c7473e9ba34ccadc3fccaf6591416764e90538cc91769ae4600a",
+        "bytes": 269231572,
+        "vertices": 1085605
+      },
+      "cameras": {
+        "sha256": "3040ca198f56cdf2aa40cef4361d29f69f7367aa578e6a569253588437756f87",
+        "bytes": 561502
+      }
+    },
+    {
+      "bucket": "worldengine_navtest",
+      "id": "2021.05.25.14.16.10_veh-35_00083_00485-34f30283d3bd53ec_30k",
+      "camera_count": 920,
+      "resolutions": [
+        {
+          "width": 1920,
+          "height": 1120
+        }
+      ],
+      "point_cloud": {
+        "sha256": "72535ff4b2ecc3c35d3d568eded1b673db96957d035af1b8238ac3fe855f01fa",
+        "bytes": 23919394,
+        "vertices": 96443
+      },
+      "cameras": {
+        "sha256": "8393a885ed9ccc935cc80500e7d247dbd117cae35b89f1fbee9ec9b7c7de50dd",
+        "bytes": 374355
+      }
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "alameda_30k",
+      "camera_count": 1734,
+      "resolutions": [
+        {
+          "width": 1394,
+          "height": 793
+        }
+      ],
+      "point_cloud": {
+        "sha256": "95eb9393e7fe9b8b7db5a0a24d9f21c56373e4a8ffefb879205f10d8cd002a82",
+        "bytes": 260878932,
+        "vertices": 1051925
+      },
+      "cameras": {
+        "sha256": "726a4d1d3465c27fde231e860d8031c2caa6ab4685f8fae317d1a597f51c0637",
+        "bytes": 706428
+      }
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "berlin_30k",
+      "camera_count": 1511,
+      "resolutions": [
+        {
+          "width": 2000,
+          "height": 1140
+        }
+      ],
+      "point_cloud": {
+        "sha256": "acbc2b3699584f778e5a01d2084379c39370d08909d2f9f7921e31f52a08b989",
+        "bytes": 244140667,
+        "vertices": 984432
+      },
+      "cameras": {
+        "sha256": "03c8c00d62e7024fc5c4a5eb8b129d421172468986181c986479db0d40a1db3b",
+        "bytes": 625179
+      }
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "london_30k",
+      "camera_count": 1874,
+      "resolutions": [
+        {
+          "width": 1392,
+          "height": 793
+        }
+      ],
+      "point_cloud": {
+        "sha256": "11639b89d5f1fd2bd54a7c2edac0370e213bfc629067b34ca67d640b23ff0674",
+        "bytes": 190165699,
+        "vertices": 766791
+      },
+      "cameras": {
+        "sha256": "1a4f0b4d990691c86dc3b845eb8617ef8072329520e0ecd35cc2b2d4da98dd37",
+        "bytes": 772842
+      }
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "nyc_30k",
+      "camera_count": 990,
+      "resolutions": [
+        {
+          "width": 1393,
+          "height": 793
+        }
+      ],
+      "point_cloud": {
+        "sha256": "aa5c5be9676509fcc95cc226774e43c1a5fc08c8061f16df2f5b2ab139d86603",
+        "bytes": 312027692,
+        "vertices": 1258170
+      },
+      "cameras": {
+        "sha256": "236569d378124e710e0aadc4b774352ac12ec5d7b95696964381f115372dcdda",
+        "bytes": 405386
+      }
+    }
+  ]
+}

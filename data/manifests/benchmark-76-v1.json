@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "benchmark": "polysplat-76-v1",
+  "target_count": 76,
+  "availability_counts": {
+    "automatic": 49,
+    "manual_terms": 27,
+    "unavailable": 0
+  },
+  "protocol": {
+    "default_camera_count": 20,
+    "camera_selection": "uniform_indices_including_endpoints",
+    "exceptions": {
+      "seathru-nerf/panama_30k": 18
+    },
+    "warmup_per_camera": 10,
+    "measurements_per_camera": 50,
+    "timer": "CUDA events"
+  },
+  "profiles": {
+    "canonical": {
+      "availability": "automatic",
+      "constructor": "official_pretrained",
+      "fetcher": "graphdeco_models",
+      "source": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/datasets/pretrained/models.zip",
+      "train": null
+    },
+    "llff": {
+      "availability": "automatic",
+      "constructor": "train_3dgs",
+      "fetcher": "nerfbaselines",
+      "dataset": "llff",
+      "source": "https://github.com/Fyusion/LLFF",
+      "adapter": "llff",
+      "train": {
+        "images": "images_4",
+        "resolution": 1,
+        "eval": false,
+        "data_device": "cuda"
+      }
+    },
+    "eyeful": {
+      "availability": "automatic",
+      "constructor": "train_3dgs",
+      "fetcher": "eyeful_s3",
+      "source": "s3://fb-baas-f32eacb9-8abb-11eb-b2b8-4857dd089e15/EyefulTower/{scene}/colmap",
+      "adapter": "direct_colmap",
+      "train": {
+        "images": "images",
+        "resolution": 4,
+        "eval": true,
+        "data_device": "cuda"
+      }
+    },
+    "mill19": {
+      "availability": "automatic",
+      "constructor": "train_3dgs",
+      "fetcher": "mill19",
+      "source": "https://storage.cmusatyalab.org/mega-nerf-data/{scene}-pixsfm.tgz",
+      "adapter": "meganerf",
+      "train": {
+        "images": "images",
+        "resolution": -1,
+        "eval": true,
+        "data_device": "cuda"
+      }
+    },
+    "nerfstudio": {
+      "availability": "automatic",
+      "constructor": "train_3dgs",
+      "fetcher": "nerfbaselines",
+      "dataset": "nerfstudio",
+      "source": "https://docs.nerf.studio/quickstart/first_nerf.html#downloading-data",
+      "adapter": "nerfstudio",
+      "train": {
+        "images": "images_2",
+        "resolution": 1,
+        "eval": false,
+        "data_device": "cuda"
+      }
+    },
+    "seathru": {
+      "availability": "automatic",
+      "constructor": "train_3dgs",
+      "fetcher": "nerfbaselines",
+      "dataset": "seathru-nerf",
+      "source": "https://sea-thru-nerf.github.io/",
+      "adapter": "seathru",
+      "train": {
+        "images": "images_wb",
+        "resolution": 1,
+        "eval": false,
+        "data_device": "cuda"
+      }
+    },
+    "tanks": {
+      "availability": "manual_terms",
+      "constructor": "train_3dgs",
+      "fetcher": "nerfbaselines",
+      "dataset": "tanksandtemples",
+      "source": "https://www.tanksandtemples.org/download/",
+      "adapter": "sparse_2",
+      "requires": [
+        "accept_restricted",
+        "allow_community_mirrors"
+      ],
+      "train": {
+        "images": "images_2",
+        "resolution": 1,
+        "eval": false,
+        "data_device": "cuda"
+      }
+    },
+    "dl3dv": {
+      "availability": "manual_terms",
+      "constructor": "train_3dgs",
+      "fetcher": "manual",
+      "source": "https://github.com/DL3DV-10K/Dataset",
+      "adapter": "direct_colmap",
+      "train": {
+        "images": "images",
+        "resolution": 1,
+        "eval": true,
+        "data_device": "cpu"
+      }
+    },
+    "urban": {
+      "availability": "manual_terms",
+      "constructor": "train_3dgs",
+      "fetcher": "manual",
+      "source": "https://github.com/Linxius/UrbanScene3D",
+      "adapter": "direct_colmap",
+      "train": {
+        "images": "images",
+        "resolution": -1,
+        "eval": false,
+        "data_device": "cuda"
+      }
+    },
+    "h3dgs_30k": {
+      "availability": "automatic",
+      "constructor": "h3dgs_scaffold",
+      "fetcher": "h3dgs",
+      "source_scene": "https://repo-sam.inria.fr/fungraph/hierarchical-3d-gaussians/datasets/full_scenes/{scene}.zip",
+      "source_result": "https://repo-sam.inria.fr/fungraph/hierarchical-3d-gaussians/datasets/results/{scene}.zip",
+      "train": null
+    },
+    "h3dgs_full": {
+      "availability": "automatic",
+      "constructor": "h3dgs_hierarchy",
+      "fetcher": "h3dgs",
+      "source_scene": "https://repo-sam.inria.fr/fungraph/hierarchical-3d-gaussians/datasets/full_scenes/{scene}.zip",
+      "source_result": "https://repo-sam.inria.fr/fungraph/hierarchical-3d-gaussians/datasets/results/{scene}.zip",
+      "train": null
+    },
+    "worldengine": {
+      "availability": "manual_terms",
+      "constructor": "worldengine_retrain",
+      "fetcher": "worldengine_hf",
+      "source": "https://huggingface.co/datasets/OpenDriveLab/WorldEngine",
+      "archive": "https://huggingface.co/datasets/OpenDriveLab/WorldEngine/resolve/97ea601ead247616edb8dc149e2c444c09127a7d/data/sim_engine/assets/navtest/assets/part001.tar.gz",
+      "archive_path": "data/sim_engine/assets/navtest/assets/part001.tar.gz",
+      "archive_sha256": "047e5b5305cb7b146b837c94f3bcb163173bf576ba6e9f325888e563ff8d61a5",
+      "asset_sha256": {
+        "2021.05.25.14.16.10_veh-35_00083_00485-0c318d7923d15b78": {
+          "checkpoint": "fc7d7e45b63082052af48604cc501220a8d4007ec60f9c4480d1b069e6a02bee",
+          "video_scene_dict": "edecde1393cc309b66fc593b45b38beaf84f8aa158d83e9d8d938811698d02b0"
+        },
+        "2021.05.25.14.16.10_veh-35_00083_00485-24567f5ad57455c4": {
+          "checkpoint": "508675a8deccf62a21300c99bbe8598510d29d1efdb88162277f5f30e534832c",
+          "video_scene_dict": "1b0387a665d1636a1fd8d1838c82bfe607944989145ddf1ce20d18850ae23cf9"
+        },
+        "2021.05.25.14.16.10_veh-35_00083_00485-34f30283d3bd53ec": {
+          "checkpoint": "47566ddc2fc22a9d9f5efac57b43411c28d63a79f3bd0b6419fe68154589590b",
+          "video_scene_dict": "57ff349999db435d2cd728fa3c62e9b4a3935ef6ddb0e46e8e9f091095a99576"
+        }
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "requires": [
+        "accept_restricted"
+      ],
+      "train": {
+        "images": "images",
+        "resolution": -1,
+        "eval": false,
+        "data_device": "cuda"
+      }
+    },
+    "zipnerf": {
+      "availability": "automatic",
+      "constructor": "train_3dgs",
+      "fetcher": "nerfbaselines",
+      "dataset": "zipnerf",
+      "source": "https://storage.googleapis.com/gresearch/refraw360/zipnerf-undistorted/{scene}.zip",
+      "adapter": "sparse_2",
+      "train": {
+        "images": "images_2",
+        "resolution": 1,
+        "eval": false,
+        "data_device": "cuda"
+      }
+    }
+  },
+  "targets": [
+    {
+      "bucket": "dl3dv",
+      "id": "032dee9f_30k",
+      "source_scene": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+      "profile": "dl3dv",
+      "output": "trained_3dgs/dl3dv/032dee9f_30k"
+    },
+    {
+      "bucket": "dl3dv",
+      "id": "073f5a9b_30k",
+      "source_scene": "073f5a9b983ced6fb28b23051260558b165f328a16b2d33fe20585b7ee4ad561",
+      "profile": "dl3dv",
+      "output": "trained_3dgs/dl3dv/073f5a9b_30k"
+    },
+    {
+      "bucket": "eyeful",
+      "id": "riverview_30k",
+      "source_scene": "riverview",
+      "profile": "eyeful",
+      "output": "trained_3dgs/eyeful/riverview_30k"
+    },
+    {
+      "bucket": "eyeful",
+      "id": "table_30k",
+      "source_scene": "table",
+      "profile": "eyeful",
+      "output": "trained_3dgs/eyeful/table_30k"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "bicycle",
+      "source_scene": "bicycle",
+      "profile": "canonical",
+      "output": "flashgs_data/bicycle"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "bonsai",
+      "source_scene": "bonsai",
+      "profile": "canonical",
+      "output": "flashgs_data/bonsai"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "counter",
+      "source_scene": "counter",
+      "profile": "canonical",
+      "output": "flashgs_data/counter"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "drjohnson",
+      "source_scene": "drjohnson",
+      "profile": "canonical",
+      "output": "flashgs_data/drjohnson"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "flowers",
+      "source_scene": "flowers",
+      "profile": "canonical",
+      "output": "flashgs_data/flowers"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "garden",
+      "source_scene": "garden",
+      "profile": "canonical",
+      "output": "flashgs_data/garden"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "kitchen",
+      "source_scene": "kitchen",
+      "profile": "canonical",
+      "output": "flashgs_data/kitchen"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "playroom",
+      "source_scene": "playroom",
+      "profile": "canonical",
+      "output": "flashgs_data/playroom"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "room",
+      "source_scene": "room",
+      "profile": "canonical",
+      "output": "flashgs_data/room"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "stump",
+      "source_scene": "stump",
+      "profile": "canonical",
+      "output": "flashgs_data/stump"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "train",
+      "source_scene": "train",
+      "profile": "canonical",
+      "output": "flashgs_data/train"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "treehill",
+      "source_scene": "treehill",
+      "profile": "canonical",
+      "output": "flashgs_data/treehill"
+    },
+    {
+      "bucket": "flashgs_data",
+      "id": "truck",
+      "source_scene": "truck",
+      "profile": "canonical",
+      "output": "flashgs_data/truck"
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "campus_30k",
+      "source_scene": "campus",
+      "profile": "h3dgs_30k",
+      "output": "trained_3dgs/h3dgs/campus_30k"
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "campus_full",
+      "source_scene": "campus",
+      "profile": "h3dgs_full",
+      "output": "trained_3dgs/h3dgs/campus_full"
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "small_city_30k",
+      "source_scene": "small_city",
+      "profile": "h3dgs_30k",
+      "output": "trained_3dgs/h3dgs/small_city_30k"
+    },
+    {
+      "bucket": "h3dgs",
+      "id": "small_city_full",
+      "source_scene": "small_city",
+      "profile": "h3dgs_full",
+      "output": "trained_3dgs/h3dgs/small_city_full"
+    },
+    {
+      "bucket": "llff",
+      "id": "fern_30k",
+      "source_scene": "fern",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/fern_30k"
+    },
+    {
+      "bucket": "llff",
+      "id": "flower_30k",
+      "source_scene": "flower",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/flower_30k"
+    },
+    {
+      "bucket": "llff",
+      "id": "fortress_30k",
+      "source_scene": "fortress",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/fortress_30k"
+    },
+    {
+      "bucket": "llff",
+      "id": "horns_30k",
+      "source_scene": "horns",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/horns_30k"
+    },
+    {
+      "bucket": "llff",
+      "id": "leaves_30k",
+      "source_scene": "leaves",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/leaves_30k"
+    },
+    {
+      "bucket": "llff",
+      "id": "orchids_30k",
+      "source_scene": "orchids",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/orchids_30k"
+    },
+    {
+      "bucket": "llff",
+      "id": "room_30k",
+      "source_scene": "room",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/room_30k"
+    },
+    {
+      "bucket": "llff",
+      "id": "trex_30k",
+      "source_scene": "trex",
+      "profile": "llff",
+      "output": "trained_3dgs/llff/trex_30k"
+    },
+    {
+      "bucket": "mill19",
+      "id": "building_30k",
+      "source_scene": "building",
+      "profile": "mill19",
+      "output": "trained_3dgs/mill19/building_30k"
+    },
+    {
+      "bucket": "mill19",
+      "id": "rubble_30k",
+      "source_scene": "rubble",
+      "profile": "mill19",
+      "output": "trained_3dgs/mill19/rubble_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "bww_entrance_30k",
+      "source_scene": "bww_entrance",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/bww_entrance_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "campanelle_30k",
+      "source_scene": "campanelle",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/campanelle_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "desolation_30k",
+      "source_scene": "desolation",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/desolation_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "dozer_30k",
+      "source_scene": "dozer",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/dozer_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "egypt_30k",
+      "source_scene": "egypt",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/egypt_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "floating-tree_30k",
+      "source_scene": "floating-tree",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/floating-tree_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "library_30k",
+      "source_scene": "library",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/library_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "person_30k",
+      "source_scene": "person",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/person_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "plane_30k",
+      "source_scene": "plane",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/plane_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "redwoods2_30k",
+      "source_scene": "redwoods2",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/redwoods2_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "storefront_30k",
+      "source_scene": "storefront",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/storefront_30k"
+    },
+    {
+      "bucket": "nerfstudio",
+      "id": "vegetation_30k",
+      "source_scene": "vegetation",
+      "profile": "nerfstudio",
+      "output": "trained_3dgs/nerfstudio/vegetation_30k"
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "curasao_30k",
+      "source_scene": "curasao",
+      "profile": "seathru",
+      "output": "trained_3dgs/seathru-nerf/curasao_30k"
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "iui3_30k",
+      "source_scene": "iui3",
+      "profile": "seathru",
+      "output": "trained_3dgs/seathru-nerf/iui3_30k"
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "japanese-gradens_30k",
+      "source_scene": "japanese-gradens",
+      "profile": "seathru",
+      "output": "trained_3dgs/seathru-nerf/japanese-gradens_30k"
+    },
+    {
+      "bucket": "seathru-nerf",
+      "id": "panama_30k",
+      "source_scene": "panama",
+      "profile": "seathru",
+      "output": "trained_3dgs/seathru-nerf/panama_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "auditorium_30k",
+      "source_scene": "auditorium",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/auditorium_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "ballroom_30k",
+      "source_scene": "ballroom",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/ballroom_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "barn_30k",
+      "source_scene": "barn",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/barn_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "caterpillar_30k",
+      "source_scene": "caterpillar",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/caterpillar_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "church_30k",
+      "source_scene": "church",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/church_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "courthouse_30k",
+      "source_scene": "courthouse",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/courthouse_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "courtroom_30k",
+      "source_scene": "courtroom",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/courtroom_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "family_30k",
+      "source_scene": "family",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/family_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "francis_30k",
+      "source_scene": "francis",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/francis_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "horse_30k",
+      "source_scene": "horse",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/horse_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "ignatius_30k",
+      "source_scene": "ignatius",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/ignatius_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "lighthouse_30k",
+      "source_scene": "lighthouse",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/lighthouse_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "m60_30k",
+      "source_scene": "m60",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/m60_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "meetingroom_30k",
+      "source_scene": "meetingroom",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/meetingroom_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "museum_30k",
+      "source_scene": "museum",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/museum_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "palace_30k",
+      "source_scene": "palace",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/palace_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "panther_30k",
+      "source_scene": "panther",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/panther_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "playground_30k",
+      "source_scene": "playground",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/playground_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "temple_30k",
+      "source_scene": "temple",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/temple_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "train_30k",
+      "source_scene": "train",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/train_30k"
+    },
+    {
+      "bucket": "tanksandtemples",
+      "id": "truck_30k",
+      "source_scene": "truck",
+      "profile": "tanks",
+      "output": "trained_3dgs/tanksandtemples/truck_30k"
+    },
+    {
+      "bucket": "urbanscene3d",
+      "id": "residence_30k",
+      "source_scene": "residence",
+      "profile": "urban",
+      "output": "trained_3dgs/urbanscene3d/residence_30k"
+    },
+    {
+      "bucket": "worldengine_navtest",
+      "id": "2021.05.25.14.16.10_veh-35_00083_00485-0c318d7923d15b78_30k",
+      "source_scene": "2021.05.25.14.16.10_veh-35_00083_00485-0c318d7923d15b78",
+      "profile": "worldengine",
+      "output": "trained_3dgs/worldengine_navtest/2021.05.25.14.16.10_veh-35_00083_00485-0c318d7923d15b78_30k"
+    },
+    {
+      "bucket": "worldengine_navtest",
+      "id": "2021.05.25.14.16.10_veh-35_00083_00485-24567f5ad57455c4_30k",
+      "source_scene": "2021.05.25.14.16.10_veh-35_00083_00485-24567f5ad57455c4",
+      "profile": "worldengine",
+      "output": "trained_3dgs/worldengine_navtest/2021.05.25.14.16.10_veh-35_00083_00485-24567f5ad57455c4_30k"
+    },
+    {
+      "bucket": "worldengine_navtest",
+      "id": "2021.05.25.14.16.10_veh-35_00083_00485-34f30283d3bd53ec_30k",
+      "source_scene": "2021.05.25.14.16.10_veh-35_00083_00485-34f30283d3bd53ec",
+      "profile": "worldengine",
+      "output": "trained_3dgs/worldengine_navtest/2021.05.25.14.16.10_veh-35_00083_00485-34f30283d3bd53ec_30k"
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "alameda_30k",
+      "source_scene": "alameda",
+      "profile": "zipnerf",
+      "output": "trained_3dgs/zipnerf/alameda_30k"
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "berlin_30k",
+      "source_scene": "berlin",
+      "profile": "zipnerf",
+      "output": "trained_3dgs/zipnerf/berlin_30k"
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "london_30k",
+      "source_scene": "london",
+      "profile": "zipnerf",
+      "output": "trained_3dgs/zipnerf/london_30k"
+    },
+    {
+      "bucket": "zipnerf",
+      "id": "nyc_30k",
+      "source_scene": "nyc",
+      "profile": "zipnerf",
+      "output": "trained_3dgs/zipnerf/nyc_30k"
+    }
+  ]
+}
